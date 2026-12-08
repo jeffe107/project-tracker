@@ -1,9 +1,19 @@
 {
   "app": "orbit-tracker",
   "version": 1,
-  "exportedAt": "2026-12-08T15:17:27.877Z",
+  "exportedAt": "2026-12-08T15:33:56.821Z",
   "state": {
     "projects": [
+      {
+        "name": "Yet Another Project",
+        "description": "This is another test to check the inclusion of the following JSON",
+        "color": "#d946ef",
+        "status": "active",
+        "startDate": "2026-12-08",
+        "targetDate": "2027-01-07",
+        "id": "p_mqq5owg7yecr",
+        "createdAt": "2026-12-08T15:32:27.051Z"
+      },
       {
         "name": "Test project",
         "description": "Test the persistance of newly created projects",
@@ -39,13 +49,22 @@
         "name": "Portfolio Refresh",
         "description": "Rebuild the personal site with new case studies, sharper copy and a faster, lighter front end.",
         "color": "#06b6d4",
-        "status": "paused",
+        "status": "active",
         "startDate": "2026-09-28",
         "targetDate": "2026-12-24",
         "createdAt": "2026-09-28T13:50:44.175Z"
       }
     ],
     "objectives": [
+      {
+        "projectId": "p_mqq5owg7yecr",
+        "title": "Download another JSON",
+        "description": "Download another JSON file to see if new information is added",
+        "status": "todo",
+        "dueDate": "2026-12-29",
+        "id": "o_9g53h812zds1",
+        "createdAt": "2026-12-08T15:33:12.961Z"
+      },
       {
         "projectId": "p_5ufi9ct97nb5",
         "title": "Loaded the JSON file",
