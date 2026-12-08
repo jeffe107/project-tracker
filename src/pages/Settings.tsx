@@ -246,7 +246,7 @@ export function Settings() {
                 <div>
                   <p className="text-sm font-semibold text-content">JSON snapshot</p>
                   <p className="text-[11px] text-subtle">
-                    Full backup of every entity
+                    Replace public/data/workspace.json with this file, then commit
                   </p>
                 </div>
               </div>
@@ -354,13 +354,14 @@ export function Settings() {
           <p>
             Orbit is a static single-page app — no backend, no account, no tracking.
             It is built with React, TypeScript, Vite and Tailwind CSS, and is designed
-            to be published on GitHub Pages.
+            to be published on GitHub Pages. Edits stay in this browser until you
+            publish a newer snapshot.
           </p>
           <p className="flex items-start gap-2">
             <Github size={14} className="mt-0.5 shrink-0 text-subtle" />
-            Push your changes to GitHub and the included workflow builds and deploys
-            the site automatically. Export a JSON snapshot whenever you want a versioned
-            copy of your data in the repository.
+            Export the JSON snapshot, save it over public/data/workspace.json, then
+            commit and push. On the next load, Orbit applies that file when its
+            export time is newer than the snapshot already applied in this browser.
           </p>
         </div>
       </Card>

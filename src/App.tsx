@@ -8,9 +8,18 @@ import { DailyLog } from '@/pages/DailyLog'
 import { Reflections } from '@/pages/Reflections'
 import { Settings } from '@/pages/Settings'
 import { useUIStore } from '@/store/useUIStore'
+import { applyCommittedWorkspace } from '@/lib/workspaceFile'
 
 export default function App() {
   const theme = useUIStore((s) => s.theme)
+
+  useEffect(() => {
+    let cancelled = false
+    void applyCommittedWorkspace(() => cancelled)
+    return () => {
+      cancelled = true
+    }
+  }, [])
 
   useEffect(() => {
     const root = document.documentElement

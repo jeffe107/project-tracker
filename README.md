@@ -59,13 +59,17 @@ project page (`https://<user>.github.io/<repo>/`) without extra configuration.
 
 ## How data is stored
 
-All data is persisted in the browser under the `orbit-tracker-data` key. That means:
+Day-to-day edits are saved in this browser under the `orbit-tracker-data` key.
+The copy that survives a new browser, a cleared cache, or a GitHub Pages deploy
+is `public/data/workspace.json`.
 
-- It stays private and offline-first.
-- It is per-browser; to move to another device, use **Settings → Export** and
-  **Settings → Import**.
-- For a durable, versioned copy, export the JSON snapshot and commit it alongside
-  your code.
+1. In **Settings**, export the JSON snapshot.
+2. Replace `public/data/workspace.json` with that download. Keep this exact name.
+3. Commit and push. The site loads that file on startup when its `exportedAt`
+   time is newer than the snapshot already applied in the browser.
+
+A file saved anywhere else, including `data/workspace.json` at the repository
+root, is not published and is not read by the app.
 
 ## Project structure
 
