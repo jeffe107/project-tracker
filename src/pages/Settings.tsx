@@ -246,7 +246,7 @@ export function Settings() {
                 <div>
                   <p className="text-sm font-semibold text-content">JSON snapshot</p>
                   <p className="text-[11px] text-subtle">
-                    Replace public/data/workspace.json with this file, then commit
+                    Drop this file into public/data/, then commit
                   </p>
                 </div>
               </div>
@@ -359,9 +359,10 @@ export function Settings() {
           </p>
           <p className="flex items-start gap-2">
             <Github size={14} className="mt-0.5 shrink-0 text-subtle" />
-            Export the JSON snapshot, save it over public/data/workspace.json, then
-            commit and push. On the next load, Orbit applies that file when its
-            export time is newer than the snapshot already applied in this browser.
+            Export the JSON snapshot, drop the dated file into public/data/, then
+            commit and push. On the next build Orbit loads the newest dated snapshot
+            there when its export time is newer than the snapshot already applied in
+            this browser.
           </p>
         </div>
       </Card>

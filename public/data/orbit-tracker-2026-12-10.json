@@ -1,27 +1,37 @@
 {
   "app": "orbit-tracker",
   "version": 1,
-  "exportedAt": "2026-12-08T15:33:56.821Z",
+  "exportedAt": "2026-12-09T09:58:55.944Z",
   "state": {
     "projects": [
       {
+        "name": "Even a new Project",
+        "description": "Another project to test the platform",
+        "color": "#d946ef",
+        "status": "active",
+        "startDate": "2026-12-09",
+        "targetDate": "2027-01-08",
+        "id": "p_pz4doon3gbm7",
+        "createdAt": "2026-12-09T09:58:08.335Z"
+      },
+      {
+        "id": "p_mqq5owg7yecr",
         "name": "Yet Another Project",
         "description": "This is another test to check the inclusion of the following JSON",
         "color": "#d946ef",
         "status": "active",
         "startDate": "2026-12-08",
         "targetDate": "2027-01-07",
-        "id": "p_mqq5owg7yecr",
         "createdAt": "2026-12-08T15:32:27.051Z"
       },
       {
+        "id": "p_5ufi9ct97nb5",
         "name": "Test project",
         "description": "Test the persistance of newly created projects",
         "color": "#10b981",
         "status": "active",
         "startDate": "2026-12-08",
         "targetDate": "2027-01-07",
-        "id": "p_5ufi9ct97nb5",
         "createdAt": "2026-12-08T15:11:38.945Z"
       },
       {
@@ -57,30 +67,39 @@
     ],
     "objectives": [
       {
+        "projectId": "p_pz4doon3gbm7",
+        "title": "A new objective to purse",
+        "description": "An added objective",
+        "status": "todo",
+        "dueDate": "2026-12-30",
+        "id": "o_zxzxykoogooi",
+        "createdAt": "2026-12-09T09:58:25.266Z"
+      },
+      {
+        "id": "o_9g53h812zds1",
         "projectId": "p_mqq5owg7yecr",
         "title": "Download another JSON",
         "description": "Download another JSON file to see if new information is added",
         "status": "todo",
         "dueDate": "2026-12-29",
-        "id": "o_9g53h812zds1",
         "createdAt": "2026-12-08T15:33:12.961Z"
       },
       {
+        "id": "o_bi5xau299kw3",
         "projectId": "p_5ufi9ct97nb5",
         "title": "Loaded the JSON file",
         "description": "the JSON file was successfully loaded",
         "status": "done",
         "dueDate": "2026-12-29",
-        "id": "o_bi5xau299kw3",
         "createdAt": "2026-12-08T15:13:09.123Z"
       },
       {
+        "id": "o_9xuo36xo8gjl",
         "projectId": "p_5ufi9ct97nb5",
         "title": "Test the download of the JSON file",
         "description": "I am going to download the JSON file and then I will push a commit to see if the new project is stored",
         "status": "todo",
         "dueDate": "2026-12-29",
-        "id": "o_9xuo36xo8gjl",
         "createdAt": "2026-12-08T15:12:16.833Z"
       },
       {
@@ -149,13 +168,23 @@
     ],
     "tasks": [
       {
+        "projectId": "p_pz4doon3gbm7",
+        "objectiveId": "o_zxzxykoogooi",
+        "title": "An added task",
+        "status": "todo",
+        "priority": "medium",
+        "estimateHours": 2,
+        "id": "t_y9vtebsfgum9",
+        "createdAt": "2026-12-09T09:58:32.961Z"
+      },
+      {
+        "id": "t_mjq2uys68y58",
         "projectId": "p_5ufi9ct97nb5",
         "objectiveId": "o_9xuo36xo8gjl",
         "title": "Download the file and pushed the commit",
         "status": "todo",
         "priority": "medium",
         "estimateHours": 2,
-        "id": "t_mjq2uys68y58",
         "createdAt": "2026-12-08T15:12:39.644Z"
       },
       {
@@ -331,6 +360,7 @@
     ],
     "activities": [
       {
+        "id": "a_lcfx0p2vbr7g",
         "date": "2026-12-08",
         "projectId": "p_5ufi9ct97nb5",
         "objectiveId": null,
@@ -340,7 +370,6 @@
         "actualHours": 0,
         "status": "planned",
         "notes": "",
-        "id": "a_lcfx0p2vbr7g",
         "createdAt": "2026-12-08T15:14:50.620Z"
       },
       {
@@ -814,40 +843,13 @@
     ],
     "reflections": [
       {
-        "id": "r_0",
-        "date": "2026-12-02",
-        "achievements": "Finished the CI pipeline and merged the analytics event schema.",
-        "failures": "Lost focus late in the afternoon and left the onboarding copy unfinished.",
-        "missing": "Did not review the design tokens PR.",
-        "momentum": 3,
-        "createdAt": "2026-12-02T14:50:44.176Z"
-      },
-      {
-        "id": "r_1",
-        "date": "2026-12-03",
-        "achievements": "Shipped the landing page and cleaned up three open issues.",
-        "failures": "Billing spike slipped past the planned time box.",
-        "missing": "No time for documentation.",
+        "id": "r_5",
+        "date": "2026-12-07",
+        "achievements": "Finished the onboarding polish and drafted the weekly summary.",
+        "failures": "Background sync prototype was only partially explored.",
+        "missing": "No time to write tests for the new events.",
         "momentum": 4,
-        "createdAt": "2026-12-03T14:50:44.176Z"
-      },
-      {
-        "id": "r_2",
-        "date": "2026-12-04",
-        "achievements": "Solid deep-work block on the local cache layer.",
-        "failures": "Conflict resolution rules are still fuzzy.",
-        "missing": "Skipped the daily sync with the team.",
-        "momentum": 4,
-        "createdAt": "2026-12-04T14:50:44.176Z"
-      },
-      {
-        "id": "r_3",
-        "date": "2026-12-05",
-        "achievements": "Reviewed the component audit and closed the design system objective.",
-        "failures": "Too much context switching between two projects.",
-        "missing": "Case study imagery still not booked.",
-        "momentum": 3,
-        "createdAt": "2026-12-05T14:50:44.176Z"
+        "createdAt": "2026-12-07T14:50:44.176Z"
       },
       {
         "id": "r_4",
@@ -859,13 +861,40 @@
         "createdAt": "2026-12-06T14:50:44.176Z"
       },
       {
-        "id": "r_5",
-        "date": "2026-12-07",
-        "achievements": "Finished the onboarding polish and drafted the weekly summary.",
-        "failures": "Background sync prototype was only partially explored.",
-        "missing": "No time to write tests for the new events.",
+        "id": "r_3",
+        "date": "2026-12-05",
+        "achievements": "Reviewed the component audit and closed the design system objective.",
+        "failures": "Too much context switching between two projects.",
+        "missing": "Case study imagery still not booked.",
+        "momentum": 3,
+        "createdAt": "2026-12-05T14:50:44.176Z"
+      },
+      {
+        "id": "r_2",
+        "date": "2026-12-04",
+        "achievements": "Solid deep-work block on the local cache layer.",
+        "failures": "Conflict resolution rules are still fuzzy.",
+        "missing": "Skipped the daily sync with the team.",
         "momentum": 4,
-        "createdAt": "2026-12-07T14:50:44.176Z"
+        "createdAt": "2026-12-04T14:50:44.176Z"
+      },
+      {
+        "id": "r_1",
+        "date": "2026-12-03",
+        "achievements": "Shipped the landing page and cleaned up three open issues.",
+        "failures": "Billing spike slipped past the planned time box.",
+        "missing": "No time for documentation.",
+        "momentum": 4,
+        "createdAt": "2026-12-03T14:50:44.176Z"
+      },
+      {
+        "id": "r_0",
+        "date": "2026-12-02",
+        "achievements": "Finished the CI pipeline and merged the analytics event schema.",
+        "failures": "Lost focus late in the afternoon and left the onboarding copy unfinished.",
+        "missing": "Did not review the design tokens PR.",
+        "momentum": 3,
+        "createdAt": "2026-12-02T14:50:44.176Z"
       }
     ]
   }

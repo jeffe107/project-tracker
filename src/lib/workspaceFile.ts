@@ -1,10 +1,13 @@
 import { useStore } from '@/store/useStore'
+import { latestSnapshotFile } from 'virtual:latest-snapshot'
 
 const APPLIED_KEY = 'orbit-tracker-snapshot-at'
 
 function workspaceUrl() {
   const base = import.meta.env.BASE_URL || './'
-  return `${base.endsWith('/') ? base : `${base}/`}data/workspace.json`
+  const root = base.endsWith('/') ? base : `${base}/`
+  const file = latestSnapshotFile ?? 'workspace.json'
+  return `${root}data/${file}`
 }
 
 function whenHydrated() {
