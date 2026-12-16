@@ -1,0 +1,240 @@
+{
+  "app": "orbit-tracker",
+  "version": 1,
+  "exportedAt": "2026-12-16T06:47:49.004Z",
+  "state": {
+    "projects": [
+      {
+        "id": "p_by5rkpfhve2b",
+        "name": "Literature reading",
+        "description": "General literature reading. Project established in order to keep track of the hours spent in literature reading",
+        "color": "#d946ef",
+        "status": "active",
+        "startDate": "2026-12-14",
+        "targetDate": "2027-11-30",
+        "createdAt": "2026-12-14T07:44:14.579Z"
+      },
+      {
+        "id": "p_b7irb3r2qdi9",
+        "name": "Lysimeter",
+        "description": "Data analysis of lysimeter experiments carried out in collaboration with EPFL student Tom Girard",
+        "color": "#8b5cf6",
+        "status": "active",
+        "startDate": "2026-12-14",
+        "targetDate": "2027-02-28",
+        "createdAt": "2026-12-14T07:40:20.577Z"
+      },
+      {
+        "id": "p_aenkgrckc2jg",
+        "name": "Standardized pipeline (NCCR)",
+        "description": "Selection, testing and benchmarking a pipeline to be used by the NCCR Microbiomes in a standardized manner; at least for quick exploration of metagenomes.",
+        "color": "#10b981",
+        "status": "active",
+        "startDate": "2026-12-14",
+        "targetDate": "2027-01-26",
+        "createdAt": "2026-12-14T07:29:13.180Z"
+      }
+    ],
+    "objectives": [
+      {
+        "id": "o_z7dbvngswdu5",
+        "projectId": "p_by5rkpfhve2b",
+        "title": "Invest 2 hours per day to literature reading",
+        "description": "This reading includes both biological and bioinformatics updates. It is necessary always to leave proof of the read with notes.",
+        "status": "todo",
+        "dueDate": "2027-11-30",
+        "createdAt": "2026-12-14T07:45:00.941Z"
+      },
+      {
+        "id": "o_ov9vesf3t4kt",
+        "projectId": "p_b7irb3r2qdi9",
+        "title": "Link compositionality with geochemistry",
+        "description": "Establish a model to correlated or associate the MAG abundance/composition to geochemistry variables.",
+        "status": "todo",
+        "dueDate": "2027-02-28",
+        "createdAt": "2026-12-14T07:42:28.973Z"
+      },
+      {
+        "id": "o_v17js6e9rqen",
+        "projectId": "p_b7irb3r2qdi9",
+        "title": "Evaluate compositionality across time",
+        "description": "Use the generated MAG set to evaluate how compositionality changed during experiments.",
+        "status": "todo",
+        "dueDate": "2027-02-28",
+        "createdAt": "2026-12-14T07:41:23.951Z"
+      },
+      {
+        "id": "o_5s64lw0lijp3",
+        "projectId": "p_aenkgrckc2jg",
+        "title": "Workshop",
+        "description": "Prepare a quick workshop to introduce the use of the pipeline to all group members",
+        "status": "todo",
+        "dueDate": "2027-01-26",
+        "createdAt": "2026-12-14T07:34:15.351Z"
+      },
+      {
+        "id": "o_5vd1n4tjhdmj",
+        "projectId": "p_aenkgrckc2jg",
+        "title": "Writing documentation",
+        "description": "Writing the documentation for the pipeline adjusted to the cluster and including general use cases, along with quick tips.",
+        "status": "todo",
+        "dueDate": "2027-01-15",
+        "createdAt": "2026-12-14T07:33:20.827Z"
+      },
+      {
+        "id": "o_lv30descflqt",
+        "projectId": "p_aenkgrckc2jg",
+        "title": "Benchmarking",
+        "description": "Setting a benchmarking of the selected pipeline agains the current available for the group. It includes different operation modes and different datasets.",
+        "status": "todo",
+        "dueDate": "2027-01-08",
+        "createdAt": "2026-12-14T07:31:58.037Z"
+      },
+      {
+        "id": "o_j7oj64fadzlj",
+        "projectId": "p_aenkgrckc2jg",
+        "title": "Testing the pipeline",
+        "description": "The pipeline to be tested is nf-core/mag. Testing includes different operation modes (e.g. co-assembly), different users and database handling.",
+        "status": "in_progress",
+        "dueDate": "2026-12-25",
+        "createdAt": "2026-12-14T07:30:42.679Z"
+      }
+    ],
+    "tasks": [
+      {
+        "projectId": "p_aenkgrckc2jg",
+        "objectiveId": "o_5vd1n4tjhdmj",
+        "title": "Couple pipelines output to Depictio",
+        "status": "todo",
+        "priority": "medium",
+        "estimateHours": 72,
+        "id": "t_bjg7ek1zwumn",
+        "createdAt": "2026-12-15T12:40:58.895Z"
+      },
+      {
+        "id": "t_1sqnyljazrbo",
+        "projectId": "p_by5rkpfhve2b",
+        "objectiveId": "o_z7dbvngswdu5",
+        "title": "Literature reading",
+        "status": "todo",
+        "priority": "high",
+        "estimateHours": 10,
+        "createdAt": "2026-12-14T07:47:38.388Z"
+      },
+      {
+        "id": "t_xxckba4imqr0",
+        "projectId": "p_aenkgrckc2jg",
+        "objectiveId": "o_j7oj64fadzlj",
+        "title": "Run with different datasets",
+        "status": "todo",
+        "priority": "medium",
+        "estimateHours": 72,
+        "createdAt": "2026-12-14T07:37:31.116Z"
+      },
+      {
+        "id": "t_2vfy8ufxm722",
+        "projectId": "p_aenkgrckc2jg",
+        "objectiveId": "o_j7oj64fadzlj",
+        "title": "Run the pipeline in different modes",
+        "status": "todo",
+        "priority": "medium",
+        "estimateHours": 72,
+        "createdAt": "2026-12-14T07:37:05.594Z"
+      },
+      {
+        "id": "t_jbscqgpzlcz8",
+        "projectId": "p_aenkgrckc2jg",
+        "objectiveId": "o_j7oj64fadzlj",
+        "title": "Download databases",
+        "status": "todo",
+        "priority": "high",
+        "estimateHours": 4,
+        "createdAt": "2026-12-14T07:36:26.612Z"
+      },
+      {
+        "id": "t_f7vcudqpkxwn",
+        "projectId": "p_aenkgrckc2jg",
+        "objectiveId": "o_j7oj64fadzlj",
+        "title": "Fork, install and test",
+        "status": "done",
+        "priority": "high",
+        "estimateHours": 8,
+        "createdAt": "2026-12-14T07:36:07.079Z"
+      }
+    ],
+    "activities": [
+      {
+        "date": "2026-12-15",
+        "projectId": "p_by5rkpfhve2b",
+        "objectiveId": "o_z7dbvngswdu5",
+        "taskId": "t_1sqnyljazrbo",
+        "title": "Literature reading",
+        "plannedHours": 2,
+        "actualHours": 2,
+        "status": "done",
+        "notes": "Reviewed the paper \"Functional Diversity of Soil Microbial Communities Increases with Ecosystem Development\" to established the methodology for the lysimeter data.",
+        "id": "a_dspvr3x7io8b",
+        "createdAt": "2026-12-16T06:41:42.443Z"
+      },
+      {
+        "date": "2026-12-15",
+        "projectId": "p_aenkgrckc2jg",
+        "objectiveId": "o_5vd1n4tjhdmj",
+        "taskId": "t_bjg7ek1zwumn",
+        "title": "Attend Depictio workshop to generate interactive dashbards directly from nf-core pipelines output",
+        "plannedHours": 2,
+        "actualHours": 2,
+        "status": "done",
+        "notes": "It's pending to learn how to deploy the dashboards.",
+        "id": "a_0jl8x1ksvhsy",
+        "createdAt": "2026-12-15T12:39:55.618Z"
+      },
+      {
+        "id": "a_ev27rw2w6rha",
+        "date": "2026-12-14",
+        "projectId": "p_aenkgrckc2jg",
+        "objectiveId": "o_j7oj64fadzlj",
+        "taskId": "t_f7vcudqpkxwn",
+        "title": "Fork, install and test",
+        "plannedHours": 4,
+        "actualHours": 4,
+        "status": "done",
+        "notes": "Going through installation and adaptation to CURNAGL cluster.",
+        "createdAt": "2026-12-14T07:53:05.182Z"
+      },
+      {
+        "id": "a_swlsv46c0vu1",
+        "date": "2026-12-14",
+        "projectId": "p_by5rkpfhve2b",
+        "objectiveId": "o_z7dbvngswdu5",
+        "taskId": "t_1sqnyljazrbo",
+        "title": "Literature reading",
+        "plannedHours": 2,
+        "actualHours": 2,
+        "status": "done",
+        "notes": "Read general bee microbiome composition through review articles.",
+        "createdAt": "2026-12-14T07:48:30.889Z"
+      }
+    ],
+    "reflections": [
+      {
+        "achievements": "To evaluate the impact of the source to generate the gene catalog, the idea is to assess both clustering and clustering-free gene annotation (extracted from the MAGs) and quantification per sample using the reads. From it, the workflow will continue according to the methodology of the paper \"Functional Diversity of Soil Microbial Communities Increases with Ecosystem Development\".",
+        "failures": "",
+        "missing": "",
+        "momentum": 3,
+        "id": "r_30qwxidbq62u",
+        "date": "2026-12-15",
+        "createdAt": "2026-12-16T06:47:32.166Z"
+      },
+      {
+        "id": "r_u7qtoqz3ztp3",
+        "date": "2026-12-14",
+        "achievements": "Pre-established methodology to analyze functional diversity within the Lysimeter dataset. This is derived from the paper \"Functional diversity of soil microbial communities increases with ecosystem development\". Also, other papers were approached as \"Cayman enables large-scale analysis of gut microbiome carbohydrate-active enzyme repertoires\", \"Emergent simplicity in microbial community assembly\" and \"Evolution of Gut Microbiota Across Honeybee Species Revealed by Comparative Metagenomics\". nf-core/mag was successfully installed and test on the cluster.",
+        "failures": "",
+        "missing": "",
+        "momentum": 3,
+        "createdAt": "2026-12-14T13:23:36.855Z"
+      }
+    ]
+  }
+}
