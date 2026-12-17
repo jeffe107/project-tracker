@@ -191,7 +191,7 @@
       },
       {
         "id": "a_dspvr3x7io8b",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "projectId": "p_by5rkpfhve2b",
         "objectiveId": "o_z7dbvngswdu5",
         "taskId": "t_1sqnyljazrbo",
@@ -245,7 +245,7 @@
     "reflections": [
       {
         "id": "r_30qwxidbq62u",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "achievements": "To evaluate the impact of the source to generate the gene catalog, the idea is to assess both clustering and clustering-free gene annotation (extracted from the MAGs) and quantification per sample using the reads. From it, the workflow will continue according to the methodology of the paper \"Functional Diversity of Soil Microbial Communities Increases with Ecosystem Development\".",
         "failures": "",
         "missing": "",
